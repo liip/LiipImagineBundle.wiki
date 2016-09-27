@@ -12,7 +12,7 @@ Complete reference documentation is hosted in the [Imagine Bundle](http://symfon
 
 ## Issues
 
-**Before immediatly opening a new issue**, take the time to [search the issue history](https://github.com/liip/LiipImagineBundle/issues?q=is%3Aopen+is%3Aissue+is%3Aclosed) to rule-out others have already encountered and resolved the same issue.
+**Before immediatly opening a new issue**, take the time to [search the issue history](https://github.com/liip/LiipImagineBundle/issues?q=is%3Aopen+is%3Aissue+is%3Aclosed) and determine if anyone has already encountered the same issue.
 
 **After determining your issue is unique**, [create a new issue](https://github.com/liip/LiipImagineBundle/issues/new) and one of the many active contributors will work with you to debug and resolve your situation.
 
