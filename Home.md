@@ -16,7 +16,7 @@ Complete reference documentation is hosted in the [Imagine Bundle](http://symfon
 
 **After determining your issue is unique**, [create a new issue](https://github.com/liip/LiipImagineBundle/issues/new) and one of the many active contributors will work with you to debug and resolve your situation.
 
-> *Note: Provide as much context as humanly possible in your initial issue description. It is beneficial to provide your YML/XML config, info about your system environment, as well as other setup details. Doing so will ensure a constructive and expedient resolution.*
+> *Note: Provide detailed information in your initial issue description about your configuration, system environment, and other variables specific to your setup. The more info provided the more likely your issue will e resolved in a constructive and expedient manner.*
 
 # Development
 
