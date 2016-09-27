@@ -12,9 +12,9 @@ Complete reference documentation is hosted in the [Imagine Bundle](http://symfon
 
 ## Issues
 
-**Before immediatly opening a new issue**, please take a moment to search the [issues history](https://github.com/liip/LiipImagineBundle/issues?q=is%3Aopen+is%3Aissue+is%3Aclosed) to rule-out others have already encountered and resolved the same issue.
+**Before immediatly opening a new issue**, please take a moment to [search the issue history](https://github.com/liip/LiipImagineBundle/issues?q=is%3Aopen+is%3Aissue+is%3Aclosed) to rule-out others have already encountered and resolved the same issue.
 
-**After determining your issue is unique**, open a [new issue](https://github.com/liip/LiipImagineBundle/issues/new) and one of the many active contributors will work with you to debug and resolve your situation.
+**After determining your issue is unique**, [create a new issue](https://github.com/liip/LiipImagineBundle/issues/new) and one of the many active contributors will work with you to debug and resolve your situation.
 
 > *Note: Provide as much context as humanly possible in your initial issue description. It is beneficial to provide your YML/XML config, info about your system environment, as well as other setup details. Doing so will ensure a constructive and expedient resolution.*
 
