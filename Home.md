@@ -18,9 +18,11 @@ Complete reference documentation is hosted in the [Imagine Bundle](http://symfon
 
 Have you encountered an unexpected behavior or are you having trouble understanding proper configuration or usage of this package? No worries, we're glad to help! Many active project contributors frequent the issue tracker and will be happy to offer assistance.
 
-*But, before opening a new issue*, do take a moment to search the [issues history](https://github.com/liip/LiipImagineBundle/issues?q=is%3Aopen+is%3Aissue+is%3Aclosed) to determine if someone has already encountered the same situation. Once you have determined you have come across a new situation, feel free to open a [new issue](https://github.com/liip/LiipImagineBundle/issues/new). One of the many active project contributors will attempt to aid in a resolution in a timely manner.
+**Before immediatly opening a new issue**, please take a moment to search the [issues history](https://github.com/liip/LiipImagineBundle/issues?q=is%3Aopen+is%3Aissue+is%3Aclosed) to rule-out that your issue has already been encountered and resolved.
 
-**Note:** *Often the first few back-and-forth messages in a newly opened issue are requests for additional information about your environment, configuration, and other details. To provide context to those responding and ultimately expedite resolution of your issue, please try to provide as much information as possible when creating a new issue. Examples of useful contextual items include: the package version used, the YML/XML configuration used, the operating system used, the web server used, the data loader and cache resolved used (if applicable), and any other information you believe may be beneficial. Doing so will aid in a speedy resolution.*
+**After determining your issue is unique**, we welcome you to open a [new issue request](https://github.com/liip/LiipImagineBundle/issues/new). One of the many active project contributors will be happy to provide a direct answer, or work with you to debug the specific situation to help reach a resolution.
+
+> *Note: Provide as much context as humanly possible in your initial issue description. It is often beneficial to provide your YML/XML configuration, info about your system environment, as well as other details about your setup, and doing so will ensure your issue is resolved constructively and expediently.*
 
 # Development
 
