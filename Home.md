@@ -33,4 +33,8 @@ Have you encountered an unexpected behavior or are you having trouble understand
 
 ## Roadmap
 
-Information pertaining to the **2.x** roadmap will be added here shortly...
+### Active Work
+
+- [Rewrite Sprint 1](https://github.com/liip/LiipImagineBundle/projects/1)
+
+Information pertaining about the `2.x` roadmap will be added here shortly...
