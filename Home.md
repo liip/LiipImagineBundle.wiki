@@ -29,4 +29,4 @@ Complete reference documentation is hosted in the [Imagine Bundle](http://symfon
 
 ### Active Work
 
-- [Rewrite Sprint 1](https://github.com/liip/LiipImagineBundle/projects/1)
+- [Development Sprint 1](https://github.com/liip/LiipImagineBundle/projects/1) (*underway*)
