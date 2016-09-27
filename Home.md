@@ -1,6 +1,6 @@
 # Overview
 
-*This bundle provides an image manipulation abstraction toolkit for [Symfony](http://symfony.com/)-based projects.* The following table offers insight into the state release, testing, etc of this repository.
+*This bundle provides an image manipulation abstraction toolkit for [Symfony](http://symfony.com/)-based projects.* The following table offers insight into the state of this repository.
 
 |       Travis-CI        |        Style-CI         |        Downloads        |         Release         |
 |:----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
