@@ -8,7 +8,7 @@
 
 ## Documentation
 
-Complete reference documentation is hosted in the [Imagine Bundle](http://symfony.com/doc/master/bundles/LiipImagineBundle/index.html) chapter of the Symfony [bundle documentation](http://symfony.com/doc/bundles/). If you discover any abnormalities within the documentation, open a [new issue](https://github.com/liip/LiipImagineBundle/issues/new) so we can correct it.
+Complete reference documentation is hosted in the [Imagine Bundle](http://symfony.com/doc/master/bundles/LiipImagineBundle/index.html) chapter of the [Symfony bundle docs](http://symfony.com/doc/bundles/). If you discover abnormalities within the docs, [create an issue](https://github.com/liip/LiipImagineBundle/issues/new) so we can fix it.
 
 ## Issues
 
