@@ -21,7 +21,17 @@ sudo pip install git+https://github.com/fabpot/sphinx-php.git
 
 # Building
 
-To build the RST documentation, the files from this project need to be copied and built inside a copy of [symfony/symfony-docs](https://github.com/symfony/symfony-docs).
+## Clone Imagine Bundle
+
+To build the RST documentation, first ensure you have cloned a [this repository](https://github.com/liip/LiipImagineBundle) and have entered the repository root directory.
+
+```
+git clone https://github.com/liip/LiipImagineBundle.git && cd LiipImagineBundle
+```
+
+## Clone Symfony Documentation
+
+Next, obtain a copy of the official [Symfony documentation](https://github.com/symfony/symfony-docs) repository.
 
 ```
 git clone https://github.com/symfony/symfony-docs
