@@ -1,4 +1,4 @@
-*__Note:__ The following guide assumes a Debian/Ubuntu-derivative. Make the required changes for your specific OS if needed.*
+*__Note:__ The following guide assumes a Debian/Ubuntu-derivative operating system. You may need to amend the instructions and example commands for your system if running an alternate flavor of Linux. Non-Linux operating systems are not officially supported at this time.*
 
 # Dependencies
 
