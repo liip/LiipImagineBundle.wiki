@@ -7,13 +7,13 @@ The following system packages are required:
 - python-pip
 - sphinx-php
 
-The first two dependencies can be installed using `apt`:
+The first two dependencies are resolvable as `apt` packages:
 
 ```
 sudo apt install python-sphinx python-pip
 ```
 
-The second requirement is maintained by `fabbot` on Git and must be manually installed:
+The last dependency is a [fabpot](https://github.com/fabpot)-maintained Python extension and can be installed using `pip`:
 
 ```
 sudo pip install git+https://github.com/fabpot/sphinx-php.git 
