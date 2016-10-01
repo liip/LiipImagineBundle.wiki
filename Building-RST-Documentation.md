@@ -1,10 +1,6 @@
-# Dependencies & Setup
+*__Note:__ The following guide assumes a Debian/Ubuntu-derivative. Make the required changes for your specific OS if needed.*
 
-## Assumptions
-
-The following guide assumes a Debian/Ubuntu-derivative. Make the required changes for your specific OS if needed.
-
-## Dependencies
+# Dependencies
 
 The following system packages are required:
 - python-sphinx
