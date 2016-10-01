@@ -7,13 +7,13 @@ The following system packages are required:
 - python-pip
 - sphinx-php
 
-The first two dependencies are resolvable as `apt` packages:
+The first two dependencies provide the required [Python documentation generator](http://www.sphinx-doc.org/) executable and [package manager](https://pypi.python.org/pypi/pip):
 
 ```
 sudo apt install python-sphinx python-pip
 ```
 
-The last dependency is a [fabpot](https://github.com/fabpot)-maintained Python extension and can be installed using `pip`:
+The last dependency is a [fabpot](https://github.com/fabpot)-maintained Python extension required for PHP-specific Sphinx extensions:
 
 ```
 sudo pip install git+https://github.com/fabpot/sphinx-php.git 
