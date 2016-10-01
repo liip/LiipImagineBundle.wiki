@@ -10,11 +10,19 @@ The following system packages are required:
 The first two dependencies can be installed using `apt`:
 
 ```
-sudo apt install python-sphinx
+sudo apt install python-sphinx python-pip
 ```
 
 The second requirement is maintained by `fabbot` on Git and must be manually installed:
 
 ```
 sudo pip install git+https://github.com/fabpot/sphinx-php.git 
+```
+
+# Building
+
+To build the RST documentation, the files from this project need to be copied and built inside a copy of [symfony/symfony-docs](https://github.com/symfony/symfony-docs).
+
+```
+git clone https://github.com/symfony/symfony-docs
 ```
