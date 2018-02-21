@@ -3,11 +3,24 @@
 
 # System Dependencies
 
-You must install the [python](https://www.python.org/) interpreter, the [pip](https://pypi.python.org/pypi/pip) package manager, and the [make](https://www.gnu.org/software/make/) build tool. On Debian-based systems (Ubuntu, Mint, etc), you can accomplish this using the `apt` package manager.
+You must install the [python](https://www.python.org/) interpreter, the [pip](https://pypi.python.org/pypi/pip) package manager, the [make](https://www.gnu.org/software/make/) build tool, and the [git](https://git-scm.com/) distributed version control system. The following shows examples of installing these system dependencies on a few common operating systems.
 
 ```bash
-# using apt on debian-based systems
-apt install python python-pip make
+# debian-based (ubuntu, mint, etc) install using apt
+apt install python python-pip make git
+
+# centos and rhel install using yum
+yum install epel-release
+yum install python python-pip make git
+
+# fedora install using dnf
+dnf install python python-pip make git
+
+# arch install using pacman
+pacman -S python2 python2-pip make git
+
+# opensuse install using zypper
+zypper install python python-pip make git
 ```
 
 *For additional guidance on installing [python](https://www.python.org/) or pip, reference the [python download guide](https://wiki.python.org/moin/BeginnersGuide/Download) or [pip installation guide](https://pip.pypa.io/en/stable/installing/), respectively.*
@@ -29,9 +42,9 @@ cd imagine-bundle
 cd /home/user/project/my-local-imagine-copy
 ```
 
-## Clone Symfony Docs Repository
+## Clone Symfony Docs and Link Imagine Bundle
 
-Clone a copy of the official [Symfony documentation](https://github.com/symfony/symfony-docs) repository and enter the newly created directory. Inside the symfony documentation repository, create a symbolic link pointing to this bundle's RST documentation root directory.
+Clone a copy of the official [Symfony documentation](https://github.com/symfony/symfony-docs) repository and enter the newly created directory. Inside the symfony documentation repository, create a symbolic link pointing to this bundle's RST documentation root directory and reference the Imagine Bundle from within the `index.rst` file of the Symfony documentation.
 
 ```bash
 # clone the symfony documentation repo and enter it
@@ -40,6 +53,9 @@ cd symfony-docs
 
 # create symbolic link to imagine bundle repo
 ln -s ../Resources/doc/ liip-imagine-bundle
+
+# add imagine reference to symfony's index file
+echo -ne "\n.. toctree::\n    :hidden:\n\n    liip-imagine-bundle/index\n" >> index.rst
 ```
 
 ## Setup Build Environment
@@ -85,7 +101,7 @@ You should receive __no build errors or warnings__. If you are testing your own 
 
 You can view the resulting HTML documentation for Imagine Bundle by viewing `liip-imagine-bundle/index.html` in a browser of your choice. Using [Google Chrome](https://www.google.com/chrome/) you can view the compiled documentation using the following:
 
-```bash
+```
 # open the compiled html using google chrome
 google-chrome _build/html/liip-imagine-bundle/index.html
 ```
