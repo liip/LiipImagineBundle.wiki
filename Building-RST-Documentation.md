@@ -6,24 +6,28 @@
 You must install the [python](https://www.python.org/) interpreter, the [pip](https://pypi.python.org/pypi/pip) package manager, the [make](https://www.gnu.org/software/make/) build tool, and the [git](https://git-scm.com/) distributed version control system. The following shows examples of installing these system dependencies on a few common operating systems.
 
 ```bash
-# debian-based (ubuntu, mint, etc) install using apt
+# debian-based (ubuntu, mint, etc) using apt
 apt install python python-pip make git
 
-# centos and rhel install using yum
+# centos and red hat enterprise linux using yum
 yum install epel-release
 yum install python python-pip make git
 
-# fedora install using dnf
+# fedora using dnf
 dnf install python2 python2-pip make git
 
-# arch install using pacman
+# archlinux using pacman
 pacman -S python2 python2-pip make git
 
-# opensuse install using zypper and pip installation script
+# opensuse using zypper and pip installation script
 zypper install python make git
 wget https://bootstrap.pypa.io/get-pip.py
 sudo python get-pip.py
 rm get-pip.py
+
+# mac osx using homebrew
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew install python make git
 ```
 
 *For additional guidance on installing [python](https://www.python.org/) or pip, reference the [python download guide](https://wiki.python.org/moin/BeginnersGuide/Download) or [pip installation guide](https://pip.pypa.io/en/stable/installing/), respectively.*
