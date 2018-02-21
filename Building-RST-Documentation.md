@@ -14,7 +14,7 @@ yum install epel-release
 yum install python python-pip make git
 
 # fedora install using dnf
-dnf install python python-pip make git
+dnf install python2 python2-pip make git
 
 # arch install using pacman
 pacman -S python2 python2-pip make git
