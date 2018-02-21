@@ -19,8 +19,11 @@ dnf install python python-pip make git
 # arch install using pacman
 pacman -S python2 python2-pip make git
 
-# opensuse install using zypper
-zypper install python python-pip make git
+# opensuse install using zypper and pip installation script
+zypper install python make git
+wget https://bootstrap.pypa.io/get-pip.py
+sudo python get-pip.py
+rm get-pip.py
 ```
 
 *For additional guidance on installing [python](https://www.python.org/) or pip, reference the [python download guide](https://wiki.python.org/moin/BeginnersGuide/Download) or [pip installation guide](https://pip.pypa.io/en/stable/installing/), respectively.*
