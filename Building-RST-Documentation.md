@@ -85,7 +85,7 @@ You should receive __no build errors or warnings__. If you are testing your own 
 
 You can view the resulting HTML documentation for Imagine Bundle by viewing `liip-imagine-bundle/index.html` in a browser of your choice. Using [Google Chrome](https://www.google.com/chrome/) you can view the compiled documentation using the following:
 
-```
+```bash
 # open the compiled html using google chrome
 google-chrome _build/html/liip-imagine-bundle/index.html
 ```
