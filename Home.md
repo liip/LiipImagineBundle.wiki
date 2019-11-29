@@ -22,8 +22,8 @@ Complete reference documentation is hosted in the [Imagine Bundle](http://symfon
 
 ## Branches
 
-- **[1.x](https://github.com/liip/LiipImagineBundle/tree/1.0)** (current release, *supported*)
-- **[2.x](https://github.com/liip/LiipImagineBundle/tree/2.0)** (development branch, *__not__ suported*)
+- **[1.x](https://github.com/liip/LiipImagineBundle/tree/1.0)** (old release, *not supported*)
+- **[2.x](https://github.com/liip/LiipImagineBundle/tree/2.0)** (current release, *supported*)
 
 ## Roadmap
 
